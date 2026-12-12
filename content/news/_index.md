@@ -6,6 +6,16 @@ hidemeta: true
 <div style="display: flex; flex-direction: column; gap: 12px; font-size: 1rem; line-height: 1.6;">
 
 <div style="display: flex; align-items: flex-start; gap: 15px;">
+  <strong style="min-width: 110px; flex-shrink: 0;">11/12/26</strong>
+  <span>✨ I have accepted a permanent position as Lecturer (Assistant Professor) in Developmental Psychology at the University of St Andrews, starting in August 2027. I couldn’t be happier to return to St Andrews and develop my research programme and lab in such a wonderful School! </span>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 15px;">
+  <strong style="min-width: 110px; flex-shrink: 0;">11/12/26</strong>
+  <span>🎤 Talk at the Incollo Seminars (Graduate School of Education at Kyoto University) .</span>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 15px;">
   <strong style="min-width: 110px; flex-shrink: 0;">09/11/26</strong>
   <span>🎉 Welcome Party at the Saito Lab in Kyoto around Sukiyaki.</span>
 </div>
