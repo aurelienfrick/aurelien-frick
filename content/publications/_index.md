@@ -15,6 +15,10 @@ Many of these papers are open access. If you experience access limitations, I’
 
 </p>
 
+<li><strong>Frick, A.</strong> Others in Mind: Social Presence as a Regulator of Cognition Across Primates. (in press). <I>Perspectives on Psychological Science</I>.
+
+</p>
+
 <li><strong>Frick, A.</strong>, Jarrold, C., Seed, A. M. <a href="https://doi.org/10.1093/chidev/aacag200" target="_blank" style="text-decoration:none; border:none; color:#4da3ff;"> Beyond social facilitation and inhibition: Experimenter presence regulates executive function engagement in children.</a> (2026). <I>Child Development</I>, aacag200.
 
 </p>
