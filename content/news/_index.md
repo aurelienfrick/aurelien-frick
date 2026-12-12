@@ -12,7 +12,7 @@ hidemeta: true
 
 <div style="display: flex; align-items: flex-start; gap: 15px;">
   <strong style="min-width: 110px; flex-shrink: 0;">11/12/26</strong>
-  <span>🎤 Talk at the Incollo Seminars (Graduate School of Education at Kyoto University) .</span>
+  <span>🎤 Talk at the Incollo Seminars (Graduate School of Education at Kyoto University).</span>
 </div>
 
 <div style="display: flex; align-items: flex-start; gap: 15px;">
