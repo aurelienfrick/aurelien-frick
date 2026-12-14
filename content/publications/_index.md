@@ -42,7 +42,7 @@ Relative contribution of associative memory and working memory to subjective org
 
 <li>
 <strong>Frick, A.</strong>, McEwen, E. S., & Seed, A. M. (2026).
-<a href="https://doi.org/10.1007/s10071-026" target="_blank"
+<a href="https://doi.org/10.1007/s10071-025-02014-4" target="_blank"
 style="text-decoration:none; border:none; color:#4da3ff;">
 Chimpanzees’ working memory is not affected by the presence and activity of zoo visitors
 </a>. <i>Animal Cognition, 29</i>(7).
