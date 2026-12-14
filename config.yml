@@ -75,7 +75,7 @@ params:
     <i> Last updated: 14/12/26 </i>
           "
           imageUrl: "Photo_Website.jpg"
-          imageWidth: 280
+          imageWidth: 230
           imageHeight: 280
           buttons:
             - name: About
