@@ -117,7 +117,7 @@ Delivering a short activity about research to 7-8 years-old, May 2025
 <strong>Frick, A.</strong>, Jarrold, C., Seed, A. M. <a href="https://doi.org/10.1093/chidev/aacag200" target="_blank" style="text-decoration:none; border:none; color:#4da3ff;"> Beyond social facilitation and inhibition: Experimenter presence regulates executive function engagement in children.</a> (2026). <I>Child Development</I>, aacag200.
   
 <strong>Frick, A.</strong>, McEwen, E. S., & Seed, A. M. (2026).
-<a href="https://doi.org/10.1007/s10071-026" target="_blank" style="text-decoration:none; color:#4da3ff;">
+<a href="https://doi.org/10.1007/s10071-025-02014-4" target="_blank" style="text-decoration:none; color:#4da3ff;">
 Chimpanzees’ working memory is not affected by the presence and activity of zoo visitors
 </a>. <i>Animal Cognition, 29</i>(7).<br>
 
