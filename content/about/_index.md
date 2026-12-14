@@ -109,31 +109,6 @@ Delivering a short activity about research to 7-8 years-old, May 2025
 </div>
 </div>
 
-##### ABOUT ME
-
-<div style="display:flex; align-items:center; gap:30px; flex-wrap:wrap;">
-
-<div style="flex:0 0 300px;">
-<figure style="margin:0;">
-<img src="me.jpeg" style="width:100%; border-radius:10px;">
-<figcaption class="text-muted" style="font-size:0.8em; margin-top:6px; text-align:center;">
-On the way down from Ben Ledi (©Helen Wright)
-</figcaption>
-</figure>
-</div>
-
-<div style="flex:1; min-width:300px;">
-
-<p class="text-muted" style="font-size:0.9em; text-align:justify; hyphens:auto;">
-
-I am currently a Marie Skłodowska-Curie Fellow in the School of Psychology and Neuroscience at the University of Bristol and in the Graduate School of Education at Kyoto University. I'm currently based at Kyoto University where I study the effects of the social context on children’s executive function from a developmental and cross-cultural perspective.
-
-Prior to this role, I was a Leverhulme Early Career Research Fellow in the School of Psychology and Neuroscience at the University of Andrews.
-</div>
-</div>
-
-
-
 ##### SELECTED PUBLICATIONS
 
 
